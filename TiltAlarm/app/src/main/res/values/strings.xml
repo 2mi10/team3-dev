@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">傾き迷路アラーム</string>
+    <string name="title_time">アラーム時刻</string>
+    <string name="title_difficulty">難易度</string>
+    <string name="diff_easy">うとうと（初級）</string>
+    <string name="diff_normal">すっきり（中級）</string>
+    <string name="diff_hell">絶対起きる（鬼）</string>
+    <string name="repeat_daily">毎日繰り返す</string>
+    <string name="btn_set">アラームをセット</string>
+    <string name="btn_cancel">アラームを解除</string>
+    <string name="btn_test">テスト鳴動（今すぐ）</string>
+    <string name="status_off">アラームはオフです</string>
+    <string name="status_on">次のアラーム: %s</string>
+    <string name="notif_title">アラーム鳴動中</string>
+    <string name="notif_text">タップして迷路をクリアしてください</string>
+    <string name="channel_name">アラーム</string>
+    <string name="maze_hint">スマホを傾けてボールをゴールへ導こう！</string>
+    <string name="emergency">緊急解除（10秒長押し）</string>
+</resources>
